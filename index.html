@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERDANT — Vegan Gummy Vitamins You'll Actually Finish</title>
+  <meta name="description" content="Plant-based, gelatin-free vegan vitamin gummies with clinical doses and real fruit flavor. Subscribe & Save 20% with a 30-day taste guarantee." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Promotions">
+    <div class="container announcement-bar__inner">
+      <span><strong>Subscribe &amp; Save 20%</strong> on every jar — pause or cancel anytime</span>
+      <span>·</span>
+      <span>Free Shipping over <span data-free-ship-threshold>$50</span></span>
+      <span>·</span>
+      <a href="#quiz">Take the 30-Sec Gummy Quiz →</a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="Verdant Home">
+        VERDANT<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#shop">Shop Gummies</a>
+        <a href="#quiz">Find Your Gummy</a>
+        <a href="#bundle">Build a Bundle</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="currency-switch" role="group" aria-label="Currency selector">
+          <button type="button" class="currency-btn is-active" id="curr-usd" data-currency="USD">USD</button>
+          <button type="button" class="currency-btn" id="curr-pkr" data-currency="PKR">PKR</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="orders-btn" aria-label="View my orders">
+          Orders
+        </button>
+
+        <button type="button" class="icon-btn" id="cart-open-btn" aria-label="Open shopping bag">
+          Bag <span class="cart-count" id="header-cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#shop">Shop Gummies</a>
+      <a href="#quiz">Find Your Gummy</a>
+      <a href="#bundle">Build a Bundle</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-rating">
+            <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+            <span>4.9 / 5 from 12,482 verified buyers</span>
+          </div>
+
+          <h1>Vitamins you’ll actually <mark class="pink-highlight">finish.</mark></h1>
+
+          <p class="hero-subtitle">
+            Glossy, real-fruit vegan gummies with clinical-grade doses for deeper sleep, clean daily energy, calm digestion, and year-round immunity. Zero gelatin. Zero chalky aftertaste.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn--primary" id="hero-shop-btn">Shop All Gummies</a>
+            <a href="#quiz" class="btn btn--outline" id="hero-quiz-btn">Find Your Gummy</a>
+          </div>
+
+          <div class="hero-proof">
+            <span>✓ 100% Vegan &amp; Gelatin-Free</span>
+            <span>✓ Third-Party Lab Tested</span>
+            <span>✓ 30-Day Taste Guarantee</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="assets/hero-jars.jpg" alt="Verdant glossy amber and forest-green glass jars of vegan vitamin gummies with fresh berries and citrus" />
+          </div>
+          <div class="hero-badge-card">
+            <div class="hero-badge-icon">20%</div>
+            <div>
+              <strong>Subscribe &amp; Save 20%</strong>
+              <span>Pause, skip, or cancel in one click.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lime Trust Strip -->
+    <section class="trust-strip" aria-label="Quality Guarantees">
+      <div class="container">
+        <ul class="trust-strip__list">
+          <li class="trust-strip__item">✦ 100% Plant-Based Pectin</li>
+          <li class="trust-strip__item">✦ Real Fruit Extracts Only</li>
+          <li class="trust-strip__item">✦ Only 2g Organic Cane Sugar</li>
+          <li class="trust-strip__item">✦ ISO-Certified Third-Party Tested</li>
+          <li class="trust-strip__item">✦ 30-Day Empty-Jar Taste Guarantee</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Daily Rituals</span>
+          <h2>Shop our plant-based <mark class="lime-highlight">gummies</mark></h2>
+          <p>Every jar holds 60 glossy vegan gummies (a full 30-day supply). Subscribe &amp; Save 20% is pre-selected for maximum value — switch to one-time anytime.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter gummies by wellness goal">
+            <button type="button" class="filter-tab is-active" data-filter="all">All Gummies</button>
+            <button type="button" class="filter-tab" data-filter="sleep">Sleep</button>
+            <button type="button" class="filter-tab" data-filter="energy">Energy</button>
+            <button type="button" class="filter-tab" data-filter="gut">Gut Health</button>
+            <button type="button" class="filter-tab" data-filter="immunity">Immunity</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="product-search" placeholder="Search sleep, B12, elderberry..." aria-label="Search products" />
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive "Find Your Gummy" Quiz -->
+    <section class="section section--tint" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Personalized Routine</span>
+          <h2>Find your gummy in <mark class="pink-highlight">30 seconds</mark></h2>
+          <p>Tell us your wellness goals and flavor preference. We’ll match 1 to 3 targeted formulas and unlock 25% off your custom bundle.</p>
+        </div>
+
+        <div class="quiz-card" id="quiz-container">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Build Your Own Bundle -->
+    <section class="section" id="bundle">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Mix &amp; Match Savings</span>
+          <h2>Build your daily <mark class="lime-highlight">bundle</mark></h2>
+          <p>Stack 2 jars to save 15%, or 3+ jars to unlock 25% off plus free priority shipping.</p>
+        </div>
+
+        <div class="bundle-layout">
+          <div class="bundle-picker-grid" id="bundle-picker-grid">
+            <!-- Rendered dynamically by app.js -->
+          </div>
+
+          <aside class="bundle-summary" aria-label="Your Bundle Summary">
+            <h3>Your Custom Stack</h3>
+            <div class="tier-meter">
+              <div class="tier-meter__track">
+                <div class="tier-meter__fill" id="bundle-meter-fill" style="width: 0%;"></div>
+              </div>
+              <div class="tier-meter__label" id="bundle-meter-label">Add 2 jars to unlock 15% off</div>
+            </div>
+
+            <div class="bundle-slots" id="bundle-slots"></div>
+
+            <div class="bundle-totals" id="bundle-totals"></div>
+
+            <button type="button" class="btn btn--berry btn--full" id="add-bundle-btn" disabled>
+              Add Bundle to Bag
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients & Lab Transparency -->
+    <section class="section section--leaf" id="ingredients">
+      <div class="container ritual-grid">
+        <div class="ritual-image">
+          <img src="assets/lifestyle-ritual.jpg" alt="Sunlit morning flatlay of Verdant vegan fruit gummies in a ceramic dish alongside iced matcha" />
+        </div>
+
+        <div>
+          <span class="eyebrow" style="color: var(--pink);">Radical Transparency</span>
+          <h2 style="font-size: clamp(2rem, 3.6vw, 2.9rem); margin-bottom: 14px;">Made like a treat. Dosed like a lab.</h2>
+          <p>We replaced animal gelatin, corn syrup, and synthetic dyes with organic citrus pectin and bioavailable botanical extracts — tested by independent ISO labs for purity and potency.</p>
+
+          <div class="ingredient-tabs" id="ingredient-tabs" role="tablist">
+            <!-- Rendered by app.js -->
+          </div>
+
+          <div class="ingredient-panel" id="ingredient-panel">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Why Switch</span>
+          <h2>Not all gummies are created equal</h2>
+          <p>See how Verdant compares to chalky pharmacy pills and candy-aisle vitamins.</p>
+        </div>
+
+        <div class="comparison-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>What Matters</th>
+                <th class="col-verdant">Verdant Gummies</th>
+                <th>Chalky Pills</th>
+                <th>Candy Vitamins</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>100% Vegan Pectin (Zero Gelatin)</td>
+                <td class="col-verdant">✓ Always</td>
+                <td>Rarely</td>
+                <td>✗ Pork/Beef Gelatin</td>
+              </tr>
+              <tr>
+                <td>Clinical, Bioavailable Doses</td>
+                <td class="col-verdant">✓ Full Daily Dose</td>
+                <td>✓ Yes</td>
+                <td>✗ Under-dosed</td>
+              </tr>
+              <tr>
+                <td>Sugar per Serving</td>
+                <td class="col-verdant">✓ Only 2g Organic</td>
+                <td>0g</td>
+                <td>✗ 6g–9g Corn Syrup</td>
+              </tr>
+              <tr>
+                <td>Third-Party Lab COA Verified</td>
+                <td class="col-verdant">✓ Every Batch</td>
+                <td>Varies</td>
+                <td>✗ Rarely</td>
+              </tr>
+              <tr>
+                <td>Actually Enjoy Taking Daily</td>
+                <td class="col-verdant">✓ 94% Finish Jar</td>
+                <td>✗ 52% Quit Early</td>
+                <td>✓ Sweet Only</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section section--tint" id="reviews">
+      <div class="container">
+        <div class="reviews-top">
+          <div>
+            <span class="eyebrow">Verified Reviews</span>
+            <div class="reviews-score">
+              <span class="reviews-score__num" id="avg-rating-num">4.9</span>
+              <div>
+                <div class="stars">★★★★★</div>
+                <small style="color: var(--muted);" id="review-count-label">Based on 12,482 verified reviews</small>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+            <div class="filter-tabs" id="review-filters">
+              <button type="button" class="filter-tab is-active" data-review-filter="all">All</button>
+              <button type="button" class="filter-tab" data-review-filter="dream-berry">Dream Berry</button>
+              <button type="button" class="filter-tab" data-review-filter="daily-spark">Daily Spark</button>
+              <button type="button" class="filter-tab" data-review-filter="gut-glow">Gut Glow</button>
+              <button type="button" class="filter-tab" data-review-filter="shield-up">Shield Up</button>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" id="write-review-btn">Write a Review</button>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Questions?</span>
+          <h2>Everything you need to know</h2>
+          <p>Quick answers about subscriptions, halal-friendly vegan ingredients, shipping, and our taste guarantee.</p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">VERDANT<span class="brand-dot"></span></div>
+          <p class="footer-desc">
+            Plant-based vitamin gummies crafted to taste like a real fruit treat while delivering clinical daily support. Join our list for 15% off your first jar.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email" required aria-label="Email address" />
+            <button type="submit" class="btn btn--lime btn--sm">Get 15% Off</button>
+          </form>
+          <div class="newsletter-msg" id="newsletter-msg" aria-live="polite"></div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#shop">Dream Berry (Sleep)</a></li>
+            <li><a href="#shop">Daily Spark (Energy)</a></li>
+            <li><a href="#shop">Gut Glow (Digestion)</a></li>
+            <li><a href="#shop">Shield Up (Immunity)</a></li>
+            <li><a href="#bundle">Build a Bundle</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ritual &amp; Science</h4>
+          <ul>
+            <li><a href="#quiz">Find Your Gummy Quiz</a></li>
+            <li><a href="#ingredients">Ingredient Library</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#faq">30-Day Taste Guarantee</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">Manage Subscription</a></li>
+            <li><a href="#faq">Shipping &amp; Returns</a></li>
+            <li><a href="#faq">Halal &amp; Vegan Standards</a></li>
+            <li><a href="mailto:hello@verdantgummies.com">hello@verdantgummies.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Verdant Botanicals. All rights reserved.</span>
+        <span>*These statements have not been evaluated by the FDA. Products are not intended to diagnose, treat, cure, or prevent any disease.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop Overlay -->
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+  <!-- Slide-out Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Bag (<span id="drawer-cart-count">0</span>)</h3>
+      <button type="button" class="close-btn" id="cart-close-btn" aria-label="Close bag">×</button>
+    </div>
+
+    <div class="shipping-bar" id="shipping-bar">
+      <div id="shipping-bar-text">Add $50 more for FREE shipping</div>
+      <div class="shipping-bar__track">
+        <div class="shipping-bar__fill" id="shipping-bar-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container"></div>
+
+    <div class="drawer-footer">
+      <form class="promo-row" id="promo-form">
+        <input type="text" id="promo-input" placeholder="Promo code (try VERDANT20)" aria-label="Promo code" />
+        <button type="submit" class="btn btn--outline btn--sm">Apply</button>
+      </form>
+      <div id="promo-feedback" style="font-size: 0.78rem; color: var(--berry); font-weight: 600; margin-bottom: 10px;"></div>
+
+      <div id="cart-totals-container"></div>
+
+      <button type="button" class="btn btn--primary btn--full" id="checkout-open-btn" disabled>
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal" id="pdp-modal" role="dialog" aria-modal="true" aria-labelledby="pdp-title">
+    <div class="modal-header">
+      <h3 id="pdp-title">Product Details</h3>
+      <button type="button" class="close-btn" data-close-modal="pdp-modal" aria-label="Close modal">×</button>
+    </div>
+    <div class="modal-body" id="pdp-body"></div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal-header">
+      <h3 id="checkout-title">Secure Checkout</h3>
+      <button type="button" class="close-btn" data-close-modal="checkout-modal" aria-label="Close checkout">×</button>
+    </div>
+    <div class="modal-body" id="checkout-body"></div>
+  </div>
+
+  <!-- Write a Review Modal -->
+  <div class="modal modal--sm" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+    <div class="modal-header">
+      <h3 id="review-modal-title">Write a Verified Review</h3>
+      <button type="button" class="close-btn" data-close-modal="review-modal" aria-label="Close review form">×</button>
+    </div>
+    <div class="modal-body">
+      <form id="review-form">
+        <div class="form-field">
+          <label for="rev-product">Which gummy did you try?</label>
+          <select id="rev-product" required>
+            <option value="dream-berry">Dream Berry (Sleep)</option>
+            <option value="daily-spark">Daily Spark (Energy)</option>
+            <option value="gut-glow">Gut Glow (Gut Health)</option>
+            <option value="shield-up">Shield Up (Immunity)</option>
+          </select>
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="rev-name">Your Name</label>
+            <input type="text" id="rev-name" placeholder="e.g. Ayesha K." required />
+          </div>
+          <div class="form-field">
+            <label for="rev-rating">Rating</label>
+            <select id="rev-rating">
+              <option value="5">★★★★★ (5/5)</option>
+              <option value="4">★★★★☆ (4/5)</option>
+              <option value="3">★★★☆☆ (3/5)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="rev-title">Headline</label>
+          <input type="text" id="rev-title" placeholder="Best tasting vitamins I've tried" required />
+        </div>
+        <div class="form-field">
+          <label for="rev-text">Your Experience</label>
+          <textarea id="rev-text" rows="3" placeholder="Share how it tasted and worked for your routine..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order History Modal -->
+  <div class="modal modal--sm" id="orders-modal" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title">
+    <div class="modal-header">
+      <h3 id="orders-modal-title">Your Orders</h3>
+      <button type="button" class="close-btn" data-close-modal="orders-modal" aria-label="Close orders">×</button>
+    </div>
+    <div class="modal-body" id="orders-body"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
